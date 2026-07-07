@@ -36,7 +36,7 @@ public class Transaction extends BaseEntity {
     @Column(nullable = false, precision = 19, scale = 4)
     private BigDecimal amount;
 
-    @Column(nullable = false, length = 3)
+    @Column(columnDefinition = "CHAR(3)", nullable = false, length = 3)
     private String currency = "USD";
 
     @Column(columnDefinition = "TEXT")

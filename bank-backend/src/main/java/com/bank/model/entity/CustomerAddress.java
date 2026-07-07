@@ -33,7 +33,7 @@ public class CustomerAddress extends BaseEntity {
     @Column(length = 20)
     private String postalCode;
 
-    @Column(nullable = false, length = 2)
+    @Column(columnDefinition = "CHAR(2)", nullable = false, length = 2)
     private String country = "US";
 
     @Column(name = "is_primary", nullable = false)
